@@ -1,0 +1,6 @@
+service\ProductoService.class
+com\umg\catalogo\CatalogoApplication.class
+model\Producto.class
+controller\GlobalExceptionHandler.class
+repository\ProductoRepository.class
+controller\ProductoController.class
